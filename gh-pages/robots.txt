@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://d7.cocode.dk/sitemap.xml
