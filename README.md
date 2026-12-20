@@ -91,7 +91,7 @@ This is a personal project for our friend group, but if you somehow ended up her
 
 ## License
 
-MIT — Use it, modify it, make your own tournament tracker for whatever weird card game your friends invented.
+MITNC-1.0 — Use it, modify it, make your own tournament tracker for whatever weird card game your friends invented.
 
 ---
 
