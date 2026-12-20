@@ -35,7 +35,7 @@ Babak Bandpey — https://cocode.dk | https://linkedin.com/in/babakbandpey | htt
 
 ## License
 
-Apache-2.0
+MITNC-1.0
 
 ## License
 
